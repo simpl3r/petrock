@@ -1,0 +1,9 @@
+{
+  "name": "PetRock",
+  "version": "1.0.0",
+  "frame": {
+    "path": "/api/frame",
+    "chainId": 84532,
+    "network": "base-sepolia"
+  }
+}
